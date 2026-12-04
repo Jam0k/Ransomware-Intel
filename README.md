@@ -7,14 +7,14 @@ history is a timestamped record.
 **TLP:CLEAR.** Free to use in your own environment and in non-commercial community defence work, with attribution to ThreatCluster. Redistributing this data as part of a commercial product or service requires a licence; see the [terms](https://threatcluster.io/terms).
 
 <!--STATS-->
-_Last updated: 2026-12-03 08:07 UTC_
+_Last updated: 2026-12-04 15:17 UTC_
 
 | | |
 |---|---|
-| Ransomware groups tracked | **85** |
+| Ransomware groups tracked | **86** |
 | Victims in this snapshot (last 7 days, 24 hours behind) | **10** |
-| Of those, read first-hand from leak sites | **2** |
-| Onion addresses catalogued | **687** (85 confirmed up at last probe) |
+| Of those, read first-hand from leak sites | **0** |
+| Onion addresses catalogued | **687** (98 confirmed up at last probe) |
 | Known data breaches | **0** |
 <!--/STATS-->
 
@@ -132,28 +132,28 @@ Every active group, linked to its ThreatCluster page (leak-site status, mirrors,
 claimed victims, our own screenshot). Regenerated daily.
 
 <!--GROUPS-->
-_85 active groups; top 150 by claimed victims._
+_86 active groups; top 150 by claimed victims._
 
 | Group | Claimed victims | Read first-hand | Last seen |
 |---|---:|---:|---|
-| [qilin](https://threatcluster.io/dark-web/group/qilin) | 2,392 | 301 | 2026-12-02 |
-| [akira](https://threatcluster.io/dark-web/group/akira) | 1,482 | 0 | 2026-12-02 |
+| [qilin](https://threatcluster.io/dark-web/group/qilin) | 2,401 | 310 | 2026-12-04 |
+| [akira](https://threatcluster.io/dark-web/group/akira) | 1,486 | 0 | 2026-12-03 |
 | [thegentlemen](https://threatcluster.io/dark-web/group/thegentlemen) | 1,095 | 0 | 2026-11-30 |
+| [incransom](https://threatcluster.io/dark-web/group/incransom) | 991 | 77 | 2026-12-03 |
 | [play](https://threatcluster.io/dark-web/group/play) | 990 | 0 | 2026-12-01 |
-| [incransom](https://threatcluster.io/dark-web/group/incransom) | 989 | 77 | 2026-12-02 |
 | [clop](https://threatcluster.io/dark-web/group/clop) | 851 | 139 | 2026-12-02 |
 | [safepay](https://threatcluster.io/dark-web/group/safepay) | 616 | 134 | 2026-11-24 |
-| [n0n](https://threatcluster.io/dark-web/group/n0n) | 536 | 117 | 2026-12-02 |
+| [n0n](https://threatcluster.io/dark-web/group/n0n) | 537 | 118 | 2026-12-04 |
 | [lockbit5](https://threatcluster.io/dark-web/group/lockbit5) | 385 | 337 | 2026-11-30 |
 | [nightspire](https://threatcluster.io/dark-web/group/nightspire) | 360 | 24 | 2026-11-30 |
-| [everest](https://threatcluster.io/dark-web/group/everest) | 294 | 263 | 2026-12-02 |
+| [everest](https://threatcluster.io/dark-web/group/everest) | 299 | 266 | 2026-12-04 |
 | [rhysida](https://threatcluster.io/dark-web/group/rhysida) | 266 | 0 | 2026-11-30 |
-| [silentransomgroup](https://threatcluster.io/dark-web/group/silentransomgroup) | 215 | 0 | 2026-12-02 |
-| [krybit](https://threatcluster.io/dark-web/group/krybit) | 172 | 405 | 2026-11-19 |
+| [silentransomgroup](https://threatcluster.io/dark-web/group/silentransomgroup) | 219 | 0 | 2026-12-04 |
+| [krybit](https://threatcluster.io/dark-web/group/krybit) | 172 | 447 | 2026-11-19 |
 | [spacebears](https://threatcluster.io/dark-web/group/spacebears) | 172 | 73 | 2026-12-01 |
 | [ransomhouse](https://threatcluster.io/dark-web/group/ransomhouse) | 154 | 0 | 2026-12-02 |
-| [interlock](https://threatcluster.io/dark-web/group/interlock) | 148 | 57 | 2026-12-01 |
-| [pear](https://threatcluster.io/dark-web/group/pear) | 136 | 58 | 2026-11-28 |
+| [interlock](https://threatcluster.io/dark-web/group/interlock) | 149 | 57 | 2026-12-03 |
+| [pear](https://threatcluster.io/dark-web/group/pear) | 140 | 60 | 2026-12-04 |
 | [direwolf](https://threatcluster.io/dark-web/group/direwolf) | 132 | 30 | 2026-11-27 |
 | [settra](https://threatcluster.io/dark-web/group/settra) | 122 | 0 | 2026-11-20 |
 | [anubis](https://threatcluster.io/dark-web/group/anubis) | 119 | 108 | 2026-12-02 |
@@ -161,52 +161,53 @@ _85 active groups; top 150 by claimed victims._
 | [deadlock](https://threatcluster.io/dark-web/group/deadlock) | 117 | 48 | 2026-12-01 |
 | [braincipher](https://threatcluster.io/dark-web/group/braincipher) | 104 | 111 | 2026-11-25 |
 | [apt73](https://threatcluster.io/dark-web/group/apt73) | 100 | 390 | 2026-11-30 |
-| [chaos](https://threatcluster.io/dark-web/group/chaos) | 96 | 198 | 2026-11-16 |
+| [chaos](https://threatcluster.io/dark-web/group/chaos) | 96 | 202 | 2026-11-16 |
 | [payload](https://threatcluster.io/dark-web/group/payload) | 89 | 101 | 2026-11-28 |
+| [booba project](https://threatcluster.io/dark-web/group/booba%20project) | 83 | 16 | 2026-12-03 |
 | [payoutsking](https://threatcluster.io/dark-web/group/payoutsking) | 83 | 0 | 2026-11-30 |
 | [medusalocker](https://threatcluster.io/dark-web/group/medusalocker) | 79 | 0 | 2026-11-26 |
-| [booba project](https://threatcluster.io/dark-web/group/booba%20project) | 75 | 16 | 2026-12-01 |
 | [beast](https://threatcluster.io/dark-web/group/beast) | 70 | 49 | 2026-11-29 |
 | [orova](https://threatcluster.io/dark-web/group/orova) | 70 | 0 | 2026-11-26 |
 | [auditteam](https://threatcluster.io/dark-web/group/auditteam) | 69 | 52 | 2026-11-09 |
 | [aurora](https://threatcluster.io/dark-web/group/aurora) | 68 | 83 | 2026-11-30 |
-| [emperador](https://threatcluster.io/dark-web/group/emperador) | 64 | 74 | 2026-12-03 |
+| [emperador](https://threatcluster.io/dark-web/group/emperador) | 67 | 79 | 2026-12-03 |
+| [m3rx](https://threatcluster.io/dark-web/group/m3rx) | 62 | 75 | 2026-12-04 |
 | [global secret group](https://threatcluster.io/dark-web/group/global%20secret%20group) | 59 | 63 | 2026-11-16 |
 | [metaencryptor](https://threatcluster.io/dark-web/group/metaencryptor) | 56 | 105 | 2026-11-26 |
 | [panzer](https://threatcluster.io/dark-web/group/panzer) | 53 | 0 | 2026-11-30 |
 | [vortex](https://threatcluster.io/dark-web/group/vortex) | 53 | 33 | 2026-12-02 |
 | [insomnia](https://threatcluster.io/dark-web/group/insomnia) | 52 | 50 | 2026-11-23 |
+| [lamashtu](https://threatcluster.io/dark-web/group/lamashtu) | 52 | 0 | 2026-12-03 |
 | [pixelleaks](https://threatcluster.io/dark-web/group/pixelleaks) | 51 | 86 | 2026-11-26 |
 | [crypto24](https://threatcluster.io/dark-web/group/crypto24) | 50 | 7 | 2026-11-19 |
 | [wallstreet](https://threatcluster.io/dark-web/group/wallstreet) | 50 | 1 | 2026-12-01 |
 | [dark project](https://threatcluster.io/dark-web/group/dark%20project) | 49 | 43 | 2026-12-02 |
-| [lamashtu](https://threatcluster.io/dark-web/group/lamashtu) | 49 | 0 | 2026-12-02 |
 | [majinahanashi](https://threatcluster.io/dark-web/group/majinahanashi) | 39 | 0 | 2026-11-30 |
-| [bravox](https://threatcluster.io/dark-web/group/bravox) | 36 | 0 | 2026-11-30 |
-| [vexy ransomware](https://threatcluster.io/dark-web/group/vexy%20ransomware) | 36 | 35 | 2026-11-29 |
+| [vexy ransomware](https://threatcluster.io/dark-web/group/vexy%20ransomware) | 38 | 37 | 2026-12-03 |
+| [bravox](https://threatcluster.io/dark-web/group/bravox) | 37 | 0 | 2026-12-03 |
 | [whitearmor](https://threatcluster.io/dark-web/group/whitearmor) | 34 | 0 | 2026-12-02 |
-| [eclipse](https://threatcluster.io/dark-web/group/eclipse) | 30 | 13 | 2026-11-30 |
-| [soulgroup](https://threatcluster.io/dark-web/group/soulgroup) | 30 | 0 | 2026-11-27 |
-| [hyflock](https://threatcluster.io/dark-web/group/hyflock) | 29 | 0 | 2026-12-01 |
+| [eclipse](https://threatcluster.io/dark-web/group/eclipse) | 31 | 13 | 2026-12-03 |
+| [soulgroup](https://threatcluster.io/dark-web/group/soulgroup) | 31 | 0 | 2026-12-03 |
+| [hyflock](https://threatcluster.io/dark-web/group/hyflock) | 30 | 0 | 2026-12-03 |
 | [shadowbyt3$](https://threatcluster.io/dark-web/group/shadowbyt3%24) | 28 | 23 | 2026-11-16 |
-| [byod](https://threatcluster.io/dark-web/group/byod) | 25 | 0 | 2026-12-02 |
+| [byod](https://threatcluster.io/dark-web/group/byod) | 26 | 0 | 2026-12-03 |
+| [aoqin](https://threatcluster.io/dark-web/group/aoqin) | 25 | 0 | 2026-12-03 |
 | [morpheus](https://threatcluster.io/dark-web/group/morpheus) | 25 | 0 | 2026-11-09 |
-| [aoqin](https://threatcluster.io/dark-web/group/aoqin) | 24 | 0 | 2026-12-02 |
+| [inception](https://threatcluster.io/dark-web/group/inception) | 24 | 0 | 2026-12-04 |
 | [barracuda](https://threatcluster.io/dark-web/group/barracuda) | 23 | 2 | 2026-11-30 |
+| [doommageddon](https://threatcluster.io/dark-web/group/doommageddon) | 23 | 21 | 2026-12-04 |
 | [iah6477](https://threatcluster.io/dark-web/group/iah6477) | 23 | 23 | 2026-11-27 |
 | [black x](https://threatcluster.io/dark-web/group/black%20x) | 22 | 0 | 2026-12-02 |
 | [climax inc](https://threatcluster.io/dark-web/group/climax%20inc) | 22 | 12 | 2026-11-25 |
-| [doommageddon](https://threatcluster.io/dark-web/group/doommageddon) | 22 | 21 | 2026-11-13 |
 | [helix](https://threatcluster.io/dark-web/group/helix) | 20 | 22 | 2026-11-18 |
-| [inception](https://threatcluster.io/dark-web/group/inception) | 20 | 0 | 2026-12-02 |
 | [curious worm](https://threatcluster.io/dark-web/group/curious%20worm) | 18 | 39 | 2026-11-18 |
 | [netrunner](https://threatcluster.io/dark-web/group/netrunner) | 17 | 17 | 2026-11-26 |
 | [scarlettgroup](https://threatcluster.io/dark-web/group/scarlettgroup) | 16 | 0 | 2026-11-25 |
 | [silentvault](https://threatcluster.io/dark-web/group/silentvault) | 15 | 0 | 2026-11-25 |
 | [blackout](https://threatcluster.io/dark-web/group/blackout) | 14 | 0 | 2026-11-23 |
-| [everstake](https://threatcluster.io/dark-web/group/everstake) | 13 | 18 | 2026-11-23 |
+| [everstake](https://threatcluster.io/dark-web/group/everstake) | 14 | 18 | 2026-12-04 |
 | [osiris](https://threatcluster.io/dark-web/group/osiris) | 13 | 0 | 2026-12-01 |
-| [endzone](https://threatcluster.io/dark-web/group/endzone) | 11 | 576 | 2026-11-22 |
+| [endzone](https://threatcluster.io/dark-web/group/endzone) | 11 | 577 | 2026-11-22 |
 | [falcon](https://threatcluster.io/dark-web/group/falcon) | 11 | 8 | 2026-12-02 |
 | [redact](https://threatcluster.io/dark-web/group/redact) | 10 | 10 | 2026-11-05 |
 | [daixin](https://threatcluster.io/dark-web/group/daixin) | 8 | 54 | 2026-11-16 |
@@ -215,12 +216,12 @@ _85 active groups; top 150 by claimed victims._
 | [shiba](https://threatcluster.io/dark-web/group/shiba) | 7 | 0 | 2026-11-16 |
 | [handsome boy hacking club](https://threatcluster.io/dark-web/group/handsome%20boy%20hacking%20club) | 4 | 4 | 2026-11-20 |
 | [kotik](https://threatcluster.io/dark-web/group/kotik) | 4 | 0 | 2026-12-01 |
+| [redwire](https://threatcluster.io/dark-web/group/redwire) | 4 | 0 | 2026-12-03 |
+| [takahashi](https://threatcluster.io/dark-web/group/takahashi) | 4 | 0 | 2026-12-03 |
 | [puppeteer](https://threatcluster.io/dark-web/group/puppeteer) | 3 | 0 | 2026-11-28 |
 | [secp0](https://threatcluster.io/dark-web/group/secp0) | 3 | 9 | 2026-11-24 |
-| [takahashi](https://threatcluster.io/dark-web/group/takahashi) | 3 | 0 | 2026-12-01 |
 | [black-eris](https://threatcluster.io/dark-web/group/black-eris) | 2 | 0 | 2026-11-30 |
 | [destello](https://threatcluster.io/dark-web/group/destello) | 1 | 2 | 2026-11-05 |
-| [redwire](https://threatcluster.io/dark-web/group/redwire) | 1 | 0 | 2026-12-02 |
 <!--/GROUPS-->
 
 
