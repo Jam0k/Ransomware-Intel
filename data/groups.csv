@@ -1,17 +1,17 @@
 group,site_title,active,first_seen,last_seen,victim_count,language,login_gate,screenshot_url,first_party_victims,mirrors_up
-qilin,Qilin blog,yes,2022-10-08,2026-12-06,2411,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/qilin/20261203T061651Z.png,315,1
+qilin,Qilin blog,yes,2022-10-08,2026-12-07,2413,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/qilin/20261203T061651Z.png,323,1
 akira,,yes,2023-04-12,2026-12-05,1487,,,,0,0
 thegentlemen,Gentlecloud Protection,yes,2023-02-28,2026-12-04,1139,unknown,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/thegentlemen/20261014T033031Z.png,0,0
-incransom,,yes,2023-08-06,2026-12-06,993,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/incransom/20261121T062446Z.png,77,0
+incransom,,yes,2023-08-06,2026-12-07,998,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/incransom/20261121T062446Z.png,77,0
 play,PLAY NEWS,yes,2022-11-26,2026-12-04,991,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/play/20260612T033041Z.png,0,0
 clop,,yes,2020-03-13,2026-12-02,851,ru,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/clop/20261104T033023Z.png,139,0
 ransomhub,,no,2023-03-09,2025-03-31,842,,,,0,0
 dragonforce,DragonForce | Migration completed,no,2022-10-20,2026-10-30,627,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/dragonforce/20261025T033032Z.png,55,0
 safepay,SafePay Blog,yes,2023-11-10,2026-11-24,616,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/safepay/20261203T061632Z.png,134,1
-n0n,n0n,yes,,2026-12-04,581,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/n0n/20261121T062552Z.png,118,1
+n0n,n0n,yes,,2026-12-07,607,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/n0n/20261121T062552Z.png,118,1
 lockbit3,,no,2021-12-26,2025-12-05,578,,,,71,0
+lockbit5,LockBit lite chat,yes,2023-04-17,2026-12-07,388,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/lockbit5/20261121T062006Z.png,340,3
 lynx,Lynx,no,2023-05-22,2026-08-29,386,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/lynx/20261025T033121Z.png,0,0
-lockbit5,LockBit lite chat,yes,2023-04-17,2026-11-30,385,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/lockbit5/20261121T062006Z.png,337,3
 medusa,,no,2023-01-11,2026-02-14,371,,,,0,0
 nightspire,Verify human - NightSpire,yes,2025-02-17,2026-11-30,360,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/nightspire/20261121T062707Z.png,24,1
 dispossessor,,no,2020-02-03,2024-08-11,344,,,,0,0
@@ -31,14 +31,14 @@ devman,,no,2023-06-07,2026-02-04,178,,,,0,0
 8base,,no,2022-04-03,2025-02-01,177,,,,0,0
 handala,,no,2024-04-05,2026-04-15,177,,,,0,0
 funksec,,no,2023-04-13,2025-03-18,172,,,,0,0
-krybit,,yes,2026-03-30,2026-11-19,172,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/krybit/20261121T062454Z.png,447,1
+krybit,,yes,2026-03-30,2026-11-19,172,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/krybit/20261121T062454Z.png,448,1
 nova,,no,2025-03-22,2026-07-25,172,,,,0,0
 spacebears,Space Bears,yes,2024-04-25,2026-12-01,172,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/spacebears/20261128T061606Z.png,73,0
 worldleaks,World Leaks,no,2022-06-23,2026-07-21,168,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/worldleaks/20260721T033031Z.png,0,0
 blacksuit,,no,2023-06-12,2025-06-02,165,,,,0,0
 shinyhunters,,no,2024-04-23,2026-09-30,158,,,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/shinyhunters/20261203T061532Z.png,0,1
 cactus,,no,2023-07-03,2025-03-21,157,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/cactus/20260823T033211Z.png,0,0
-ransomhouse,©RansomHouse,yes,2021-06-01,2026-12-02,154,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/ransomhouse/20261121T062647Z.png,0,1
+ransomhouse,©RansomHouse,yes,2021-06-01,2026-12-07,156,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/ransomhouse/20261121T062647Z.png,0,1
 interlock,Interlock,yes,2023-12-01,2026-12-05,151,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/interlock/20261120T211623Z.png,57,0
 sarcoma,,no,2024-07-09,2026-10-31,144,,,,22,0
 pear,403 Forbidden,yes,2023-08-18,2026-12-05,141,en,no,,63,1
@@ -48,40 +48,40 @@ meow,,no,2023-09-04,2024-11-19,130,,,,0,0
 settra,,yes,2026-06-02,2026-11-20,122,,,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/settra/20261203T061614Z.png,0,0
 anubis,Captcha,yes,2025-02-25,2026-12-02,119,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/anubis/20261121T061808Z.png,108,2
 arcusmedia,,no,2024-05-08,2026-10-09,118,,,,85,0
-genesis,GENESIS,yes,2024-05-07,2026-11-06,118,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/genesis/20261121T062927Z.png,39,1
+genesis,GENESIS,no,2024-05-07,2026-11-06,118,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/genesis/20261121T062927Z.png,39,1
 deadlock,Deadlock - Blog,yes,,2026-12-01,117,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/deadlock/20261025T033537Z.png,48,1
 stormous,,no,2022-03-22,2026-07-01,113,,,,0,0
 eldorado,,no,2023-10-19,2025-01-22,112,,,,0,0
-braincipher,Brain Cipher Dataleak,yes,2024-07-01,2026-11-25,104,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/braincipher/20261121T062218Z.png,111,1
+braincipher,Brain Cipher Dataleak,yes,2024-07-01,2026-12-07,106,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/braincipher/20261121T062218Z.png,111,1
 apt73,BASHE,yes,2024-04-05,2026-11-30,100,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/apt73/20261203T061549Z.png,390,0
 kairos,Kairos,no,2024-06-26,2026-10-14,99,fr,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/kairos/20261011T033036Z.png,16,0
-chaos,CHAOS,yes,2025-02-19,2026-11-16,96,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/chaos/20261203T063614Z.png,215,1
+chaos,CHAOS,yes,2025-02-19,2026-11-16,96,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/chaos/20261203T063614Z.png,216,1
 raworld,,no,2023-04-27,2024-12-28,95,,,,0,0
 payload,Payload Rescue | Login,yes,2026-02-17,2026-11-28,89,unknown,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/payload/20261023T033022Z.png,103,2
 storm,Storm Blog,no,,2026-10-19,89,,,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/storm/20261121T062323Z.png,0,1
 payoutsking,Captcha,yes,2025-04-17,2026-12-04,85,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/payoutsking/20261121T062726Z.png,0,1
 booba project,Booba Chat,yes,,2026-12-03,83,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/booba_project/20261121T062031Z.png,16,2
-medusalocker,Verifying...,yes,2021-11-03,2026-11-26,79,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/medusalocker/20261121T061858Z.png,0,1
+medusalocker,Verifying...,yes,2021-11-03,2026-12-07,83,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/medusalocker/20261121T061858Z.png,0,1
 warlock,,no,2025-04-02,2025-11-06,78,,,,0,0
 cicada3301,,no,2024-06-04,2025-09-04,75,,,,0,0
-threeam,Verify,no,2023-08-04,2026-10-09,72,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/threeam/20261121T062812Z.png,0,1
+threeam,Verify,no,2023-08-04,2026-10-09,72,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/threeam/20261121T062812Z.png,0,0
 beast,BEAST LEAKS | Index,yes,2023-12-19,2026-11-29,70,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/beast/20261119T061648Z.png,49,0
+emperador,EMPERADOR,yes,,2026-12-07,70,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/emperador/20261025T033611Z.png,83,1
 orova,Sign In,yes,,2026-11-26,70,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/orova/20261121T062308Z.png,0,2
 auditteam,/// DATA EXPOSURE TERMINAL ///,yes,2026-02-21,2026-11-09,69,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/auditteam/20261121T061852Z.png,52,0
-aurora,Aur0ra Blog,yes,2026-04-17,2026-11-30,68,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/aurora/20261105T033025Z.png,83,0
-emperador,EMPERADOR,yes,,2026-12-06,68,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/emperador/20261025T033611Z.png,81,1
+aurora,Aur0ra Blog,yes,2026-04-17,2026-11-30,68,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/aurora/20261105T033025Z.png,84,1
 blacklock,,no,2023-11-27,2025-07-02,64,,,,0,0
 monti,,no,2022-12-07,2025-05-08,63,,,,0,0
-abyss,Abyss-data,no,2023-03-21,2026-08-26,62,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/abyss/20261121T061815Z.png,54,0
+abyss,Abyss-data,no,2023-03-21,2026-08-26,62,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/abyss/20261121T061815Z.png,54,1
 m3rx,M3RX Data Leak Site,yes,2026-04-29,2026-12-04,62,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/m3rx/20261121T061830Z.png,75,1
-global secret group,Home — Global Secret Group,yes,,2026-12-04,60,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/global_secret_group/20261121T062221Z.png,67,1
+global secret group,Home — Global Secret Group,yes,,2026-12-04,60,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/global_secret_group/20261121T062221Z.png,68,1
 alphv,,no,2021-09-09,2024-03-03,59,,,,0,0
 flocker,,no,2024-04-25,2025-07-31,59,,,,0,0
-metaencryptor,Metaencrypter::Home,yes,2023-08-16,2026-11-26,56,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/metaencryptor/20261121T062725Z.png,105,2
+metaencryptor,Metaencrypter::Home,yes,2023-08-16,2026-11-26,56,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/metaencryptor/20261121T062725Z.png,105,1
 darkvault,,no,2024-02-08,2025-01-06,55,,,,0,0
+lamashtu,Lamashtu.Blog,yes,2026-04-11,2026-12-07,55,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/lamashtu/20261009T033040Z.png,0,0
 termite,Termite,no,2023-05-11,2026-10-09,55,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/termite/20261121T062713Z.png,51,1
 gunra,G*NRA,no,2025-04-07,2026-09-04,54,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/gunra/20261025T034049Z.png,0,2
-lamashtu,Lamashtu.Blog,yes,2026-04-11,2026-12-05,54,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/lamashtu/20261009T033040Z.png,0,0
 panzer,Panzer | Blog,yes,,2026-11-30,53,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/panzer/20261121T062340Z.png,0,1
 vortex,VORTEX,yes,,2026-12-02,53,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/vortex/20261128T061529Z.png,33,1
 insomnia,Insomnia,yes,2025-02-14,2026-11-23,52,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/insomnia/20261121T062857Z.png,50,1
@@ -96,21 +96,21 @@ securotrop,,no,2025-06-11,2026-09-18,42,,,,39,0
 blackshrantac,,no,2025-09-17,2026-01-20,41,,,,0,0
 embargo,,no,2024-04-17,2026-09-09,41,,,,17,0
 j,,no,2025-02-17,2025-11-09,41,,,,0,0
+vexy ransomware,Vexy Ransomware | Blog,yes,,2026-12-06,41,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/vexy_ransomware/20261121T062534Z.png,40,1
 blacknevas,DLS,no,2023-04-24,2026-10-15,40,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/blacknevas/20261121T062952Z.png,1,1
 majinahanashi,MAJIN — Entry,yes,,2026-12-04,40,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/majinahanashi/20261121T062222Z.png,0,1
 cmdorganization,CMD // home,no,2026-01-25,2026-07-31,39,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/cmdorganization/20261121T062027Z.png,3,1
 dragonransomware,,no,2024-10-22,2024-12-17,39,,,,0,0
-vexy ransomware,Vexy Ransomware | Blog,yes,,2026-12-05,39,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/vexy_ransomware/20261121T062534Z.png,38,1
 global,,no,2025-05-28,2026-09-12,38,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/global/20261121T062919Z.png,10,0
 bravox,Verification Required,yes,2025-05-15,2026-12-03,37,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/bravox/20261203T061637Z.png,0,2
 crpxo,,no,,2026-08-02,37,,,,0,0
 helldown,,no,2024-08-05,2024-11-06,36,,,,0,0
+soulgroup,,yes,,2026-12-07,34,,,,0,0
 whitearmor,WhiteArmor,yes,,2026-12-02,34,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/whitearmor/20261121T062954Z.png,0,1
 dan0n,,no,2024-03-26,2024-08-23,33,,,,0,0
-soulgroup,,yes,,2026-12-05,32,,,,0,0
+alduin,,yes,,2026-12-07,31,,,,0,0
 alphalocker,--,no,2024-01-24,2026-02-28,31,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/alphalocker/20261121T063002Z.png,2,1
 eclipse,Eclipse Blog,yes,,2026-12-03,31,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/eclipse/20261121T062126Z.png,13,2
-alduin,,yes,,2026-12-04,30,,,,0,0
 frag,,no,2024-09-24,2025-06-12,30,,,,0,0
 hyflock,HYFLOCK Blog - Data Intelligence Platform,yes,,2026-12-03,30,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/hyflock/20261123T061548Z.png,0,1
 l group,,no,,2026-08-23,28,,,,0,0
@@ -125,7 +125,7 @@ kraken,,no,2024-02-12,2025-11-13,25,,,,0,0
 morpheus,MORPHEUS (contact morpheus.support@onionmail.org),yes,2025-01-07,2026-11-09,25,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/morpheus/20261121T062838Z.png,0,1
 zawoo,,no,,2026-09-24,25,,,,0,0
 inception,404 Not Found,yes,,2026-12-04,24,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/inception/20261123T061517Z.png,0,0
-ransomexx,RansomEXX v2,no,2020-05-14,2026-06-20,24,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/ransomexx/20261121T062509Z.png,11,1
+ransomexx,RansomEXX v2,no,2020-05-14,2026-06-20,24,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/ransomexx/20261121T062509Z.png,11,0
 barracuda,BARRACUDA,yes,,2026-11-30,23,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/barracuda/20261121T061909Z.png,2,1
 doommageddon,DOOMMAGEDDON,yes,,2026-12-04,23,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/doommageddon/20261121T062040Z.png,22,1
 iah6477,cinder,yes,2026-08-20,2026-11-27,23,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/iah6477/20261121T062348Z.png,23,1
@@ -141,7 +141,7 @@ section9,,no,,2026-07-30,20,,,,0,0
 cephalus,,no,2025-06-28,2025-08-29,19,,,,0,0
 ralord,New upgrade for Brand,no,2025-03-22,2025-04-27,19,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/ralord/20261025T034419Z.png,2,0
 trigona,,no,2023-04-11,2024-03-30,19,,,,0,0
-curious worm,CURIOUS WORM,yes,,2026-11-18,18,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/curious_worm/20261128T061513Z.png,39,1
+curious worm,CURIOUS WORM,yes,,2026-11-18,18,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/curious_worm/20261128T061513Z.png,40,1
 d4rk4rmy,,no,2025-07-07,2025-08-16,18,,,,0,0
 moneymessage,News,no,2023-01-04,2026-09-21,18,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/moneymessage/20261121T061754Z.png,0,1
 scarlettgroup,Home - SCARLETTGROUP,yes,,2026-12-05,18,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/scarlettgroup/20261025T034448Z.png,0,0
@@ -160,7 +160,7 @@ exfilsquad,,no,,2026-07-26,15,,,,18,0
 silentvault,Checkpoint,yes,,2026-11-25,15,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/silentvault/20261125T061558Z.png,0,4
 tridentlocker,,no,2025-10-21,2026-09-04,15,,,,17,0
 unsafe,,no,2022-12-21,2026-09-21,15,,,,13,1
-blackout,,yes,2024-02-26,2026-11-23,14,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/blackout/20261203T061555Z.png,0,1
+blackout,,yes,2024-02-26,2026-11-23,14,en,yes,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/blackout/20261203T061555Z.png,0,0
 donutleaks,,no,2022-08-24,2024-07-24,14,,,,0,0
 everstake,everstake,yes,,2026-12-04,14,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/everstake/20261121T063008Z.png,18,1
 orion,,no,2025-10-28,2026-08-05,14,,,,21,0
@@ -171,6 +171,7 @@ osiris,Osiris,yes,2025-12-10,2026-12-01,13,unknown,yes,https://threatcluster.lon
 icarus,,no,2026-05-05,2026-06-23,12,,,,0,0
 imncrew,,no,2025-05-05,2025-09-16,12,,,,0,0
 teamxxx,,no,2025-02-17,2025-08-04,12,,,,0,0
+2027 dataleaks,,yes,,2026-12-07,11,,,,0,0
 endzone,endzone,yes,,2026-11-22,11,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/endzone/20261121T062628Z.png,577,1
 falcon,Falcon,yes,,2026-12-02,11,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/falcon/20261121T062114Z.png,8,1
 h4x0r laab,,yes,,2026-12-05,11,,,,0,0
@@ -181,30 +182,30 @@ mallox,,no,2022-11-04,2024-07-15,10,,,,0,0
 redact,REDACT - Companies,no,,2026-11-05,10,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/redact/20261121T062239Z.png,10,1
 umbra,,no,,2026-10-10,10,,,,0,0
 mogilevich,,no,2024-02-20,2024-03-02,9,,,,0,0
-daixin,Data Leak,yes,2022-08-03,2026-11-16,8,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/daixin/20261123T061604Z.png,54,1
+obsoft,,yes,,2026-12-07,9,,,,0,0
+daixin,Data Leak,yes,2022-08-03,2026-11-16,8,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/daixin/20261123T061604Z.png,55,1
 gammax,GAMMAX // BLOG,no,,2026-09-29,8,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/gammax/20261121T062117Z.png,9,1
-obsoft,,yes,,2026-12-06,8,,,,0,0
 qiulong,,no,2024-04-19,2024-06-24,8,,,,0,0
 radiant,,no,2025-10-12,2025-10-29,8,,,,0,0
 skira,,no,2025-03-06,2025-11-18,8,,,,0,0
+spirals,Spirals,yes,,2026-12-07,8,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/spirals/20261121T062612Z.png,10,1
 the seven deadly sins,,no,,2026-10-16,8,,,,8,0
 vanhelsing,,no,2025-03-12,2025-04-05,8,,,,0,0
 xpl0itrs,xpl0itrs:~,no,2026-06-12,2026-08-20,8,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/xpl0itrs/20260916T033657Z.png,0,0
 bert,,no,2025-04-04,2025-06-10,7,,,,0,0
-blackwater,Blog,no,2026-04-17,2026-08-24,7,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/blackwater/20261128T061547Z.png,22,1
+blackwater,Blog,no,2026-04-17,2026-08-24,7,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/blackwater/20261128T061547Z.png,22,0
 chort,,no,2024-11-17,2024-11-22,7,,,,0,0
 fulcrumsec,Index of /Shame,yes,2026-05-01,2026-11-19,7,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/fulcrumsec/20261121T062736Z.png,30,2
 runsomewares,Run Some Wares,no,2024-06-22,2026-10-08,7,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/runsomewares/20261121T062255Z.png,12,1
 shiba,Shiba,yes,,2026-11-16,7,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/shiba/20261121T062337Z.png,0,1
-spirals,Spirals,yes,,2026-12-06,7,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/spirals/20261121T062612Z.png,7,1
 vypr,Blog Dashboard,no,,2026-10-05,7,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/vypr/20261121T062904Z.png,0,1
 arkana,,no,2025-03-24,2025-06-06,6,,,,0,0
 cipherforce,,no,2026-02-23,2026-02-23,6,,,,0,0
-kotik,,yes,,2026-12-05,6,,,,0,0
+kotik,,yes,,2026-12-05,6,,,,6,1
 prinzeugen,,no,2026-02-27,2026-06-28,6,,,,1,0
-redwire,,yes,,2026-12-06,6,,,,0,0
+redwire,,yes,,2026-12-06,6,,,,0,1
 silent,,no,2025-03-27,2025-06-21,6,,,,0,0
-takahashi,,yes,,2026-12-05,6,,,,0,0
+takahashi,,yes,,2026-12-05,6,,,,0,1
 0day syndicate,,no,,2026-05-29,5,,,,0,0
 bqtlock,,no,2025-07-31,2025-10-11,5,,,,0,0
 cry0,cry0 blog,no,2026-03-30,2026-10-09,5,unknown,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/cry0/20261011T034708Z.png,0,0
@@ -233,6 +234,7 @@ noname,,no,2023-09-11,2024-01-16,3,,,,0,0
 puppeteer,,yes,,2026-11-28,3,,,,0,0
 rebornvc,,no,2025-07-08,2025-07-09,3,,,,0,0
 secp0,SECP0 News,yes,2025-03-14,2026-11-24,3,en,no,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/secp0/20261121T061816Z.png,9,1
+thecabal,,yes,,2026-12-07,3,,,,0,0
 timc,,no,2026-04-09,2026-04-09,3,,,,0,0
 trisec,,no,2024-02-16,2024-02-19,3,,,,0,0
 ulose,ULOSE,no,,2026-10-27,3,,,https://threatcluster.lon1.digitaloceanspaces.com/darkweb-groups/ulose/20261025T033941Z.png,0,0
@@ -262,7 +264,6 @@ reynolds,Reynolds,no,2025-11-13,2026-02-11,1,en,no,https://threatcluster.lon1.di
 slug,,no,2024-01-15,2024-01-18,1,,,,0,0
 walocker,,no,2025-06-10,2025-06-10,1,,,,0,0
 zerotolerance,,no,2024-05-05,2024-05-09,1,,,,0,0
-2027 dataleaks,,no,,,0,,,,0,0
 abrahams_ax,,no,,,0,,,,0,0
 adminlocker,,no,,,0,,,,0,0
 againstthewest,,no,,,0,,,,0,0
