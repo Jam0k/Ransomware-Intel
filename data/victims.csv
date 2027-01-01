@@ -1,11 +1,11 @@
 group,victim,country,sector,discovered,post_url,status,delisted_date,first_party
-payload,REMASA,ES,Manufacturing,2026-12-28,http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/2a5deb73-237e-42a0-aa8f-9e59e09ebea7,listed,,yes
-payload,QS Informatica,IT,Technology,2026-12-28,http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/fb9ed103-0bbc-4159-948c-b8d35bde6314,listed,,yes
-payload,BMB Gesellschaft für Materialprüfung mbH,DE,Manufacturing,2026-12-28,http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/b3f093ca-b54a-4b7d-a586-87b69971d265,listed,,yes
-payload,NIPAL,IT,Retail & E-Commerce,2026-12-28,http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/86adfc38-5d5d-42f4-9c2a-b77ea9d61230,listed,,yes
-payload,Silbersiepe Immobilien,DE,Other,2026-12-28,http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/49af0f7d-26a0-4a99-b584-1d23ef1ad843,listed,,yes
-osiris,Burns & Bynum,US,Professional Services,2026-12-28,http://osirisbm3357xrccnid23nlyuqwzbgqheaei6dxvyi34tbkqr3bmvfid.onion,listed,,no
-falcon,C******* C***********,,,2026-12-28,http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies,listed,,yes
-incransom,GC Biopharma,KR,Healthcare,2026-12-28,http://incbacg6bfwtrlzwdbqc55gsfl763s3twdtwhp27dzuik6s6rwdcityd.onion,listed,,yes
-n0n,175 Hospital,VN,Healthcare,2026-12-28,http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-hosp175,listed,,no
-n0n,Hospital Adventista de Belém,BR,Healthcare,2026-12-28,http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-adventistbelem,listed,,yes
+thegentlemen,Apunto Reformas,ES,Other,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
+thegentlemen,AGB Ingeniería,ES,Professional Services,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
+thegentlemen,Teadit North America,US,Manufacturing,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
+thegentlemen,Sagrada Família,ES,Hospitality,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#sagradafamilia.org,listed,,no
+thegentlemen,Abaco Systems,US,Government & Defense,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
+thegentlemen,ams OSRAM,AT,Manufacturing,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
+thegentlemen,Vishay,US,Manufacturing,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
+thegentlemen,Siliconware Precision Industries,TW,Manufacturing,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
+thegentlemen,ASE Technology Holding,TW,Manufacturing,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
+thegentlemen,Amkor Technology,US,Manufacturing,2026-12-29,http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion,listed,,no
